@@ -13,7 +13,7 @@ El módulo recorre el desarrollo del software de extremo a extremo: lenguajes y 
 | [UP03](UP03.md) | Depuración de código | | [¡A la caza del bug!](UP03-actividad.md) |
 | [UP04](UP04.md) | Sistema de control de versiones | | [Prácticas formativas](UP04-actividades-formativas.md) |
 | [UP05](UP05.md) | GitHub. Desarrollo colaborativo e integración con el IDE | | [Pixel War EDE](UP05-actividad.md) |
-| UP06 | Fases en el desarrollo y ejecución del software | | |
+| [UP06](UP06.md) | Fases en el desarrollo y ejecución del software | | [Actividades](UP06-actividades.md) |
 | UP07 | Diseño orientado a objetos | | |
 | UP08 | Diagramas de clases | | |
 | UP09 | UML. Diagramas de comportamiento | | |
