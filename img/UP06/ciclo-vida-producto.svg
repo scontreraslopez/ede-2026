@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="660" viewBox="0 0 1340 660">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1340.0" height="660.0" rx="0" fill="#fbfcfe"/>
+<text x="670.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">El ciclo de vida de un producto</text>
+<text x="670.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Los ingresos que genera a lo largo del tiempo</text>
+<rect x="170.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#d7f1e2"/>
+<rect x="170" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<text x="255.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Desarrollo</text>
+<rect x="340.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#d3eff2"/>
+<rect x="340" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<line x1="340.0" y1="140.0" x2="340.0" y2="480.0" stroke="#cfd5df" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="425.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Introducción</text>
+<rect x="510.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#dbe8fb"/>
+<rect x="510" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<line x1="510.0" y1="140.0" x2="510.0" y2="480.0" stroke="#cfd5df" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="595.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Crecimiento</text>
+<rect x="680.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#e4e0fb"/>
+<rect x="680" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<line x1="680.0" y1="140.0" x2="680.0" y2="480.0" stroke="#cfd5df" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="765.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Madurez</text>
+<rect x="850.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#fde3c8"/>
+<rect x="850" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<line x1="850.0" y1="140.0" x2="850.0" y2="480.0" stroke="#cfd5df" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="935.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Saturación</text>
+<rect x="1020.0" y="140.0" width="170.0" height="340.0" rx="0" fill="#fbe0df"/>
+<rect x="1020" y="140" width="170" height="340" fill="white" opacity="0.35"/>
+<line x1="1020.0" y1="140.0" x2="1020.0" y2="480.0" stroke="#cfd5df" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="1105.0" y="510.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Declive</text>
+<line x1="150.0" y1="480.0" x2="1220.0" y2="480.0" stroke="#4a5368" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-ink)"/>
+<line x1="170.0" y1="490.0" x2="170.0" y2="115.0" stroke="#4a5368" stroke-width="2.5" stroke-linecap="round" marker-end="url(#ah-ink)"/>
+<text x="140" y="310.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" fill="#1b2440" text-anchor="middle" transform="rotate(-90 140 310.0)">Ingresos</text>
+<text x="1230.0" y="487.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" fill="#1b2440" text-anchor="start">Tiempo</text>
+<path d="M 170 468 L 340 468 C 400 468 460 445 510 405 C 570 355 620 285 680 252 C 740 218 800 196 850 196 C 910 196 970 210 1020 236 C 1080 268 1140 322 1190 392" stroke="#1b2440" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="850" cy="196" r="7" fill="#7c6fe0"/>
+<text x="850.0" y="178.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#4b3fb5" text-anchor="middle">máximo de ingresos</text>
+<text x="255.0" y="455.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#4a5368" text-anchor="middle" font-style="italic">aún no ingresa: solo cuesta</text>
+<rect x="173.0" y="545.0" width="164.0" height="40.0" rx="10" fill="#d7f1e2"/>
+<text x="255.0" y="571.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1d6b42" text-anchor="middle">Proyecto</text>
+<rect x="343.0" y="545.0" width="674.0" height="40.0" rx="10" fill="#dbe8fb"/>
+<text x="680.0" y="571.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1d4f99" text-anchor="middle">Operación: mantenimiento y evolución (nuevos proyectos si hace falta)</text>
+<rect x="1023.0" y="545.0" width="164.0" height="40.0" rx="10" fill="#fbe0df"/>
+<text x="1105.0" y="571.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#a3261f" text-anchor="middle">Sunset</text>
+<text x="680.0" y="625.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="middle" font-style="italic">El producto no se apaga sin más: su retirada también se planifica (sunset).</text>
+</svg>
