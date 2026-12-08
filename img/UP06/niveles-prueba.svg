@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="790" viewBox="0 0 1400 790">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1400.0" height="790.0" rx="0" fill="#fbfcfe"/>
+<text x="700.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">Los niveles de prueba</text>
+<text x="700.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Cada nivel amplía el alcance de lo que se prueba (ejemplo: la web del club)</text>
+<rect x="40.0" y="120.0" width="920.0" height="640.0" rx="18" fill="#eef8f2" stroke="#2f9e63" stroke-width="2.5"/>
+<text x="64.0" y="156.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="start"><tspan font-weight="800" fill="#1d6b42">Aceptación  </tspan><tspan font-weight="normal" fill="#1b2440">el club la prueba con sus casos reales y da el visto bueno</tspan></text>
+<rect x="70.0" y="180.0" width="860.0" height="565.0" rx="18" fill="#eef4fd" stroke="#2f7de1" stroke-width="2.5"/>
+<text x="94.0" y="216.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="start"><tspan font-weight="800" fill="#1d4f99">Sistema  </tspan><tspan font-weight="normal" fill="#1b2440">la web completa: inscribir a un jugador, pagar y recibir el correo</tspan></text>
+<rect x="100.0" y="240.0" width="800.0" height="490.0" rx="18" fill="#f4f2fe" stroke="#7c6fe0" stroke-width="2.5"/>
+<text x="124.0" y="276.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="start"><tspan font-weight="800" fill="#4b3fb5">Integración  </tspan><tspan font-weight="normal" fill="#1b2440">¿se entienden la web, la pasarela de pago y la base de datos?</tspan></text>
+<rect x="130.0" y="300.0" width="340.0" height="400.0" rx="14" fill="white" stroke="#cfd5df" stroke-width="2"/>
+<text x="300.0" y="334.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Web del club</text>
+<rect x="155.0" y="360.0" width="290.0" height="170.0" rx="14" fill="#d3eff2" stroke="#1f9aa8" stroke-width="2.5"/>
+<text x="175.0" y="396.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#13646e" text-anchor="start">Unitarias</text>
+<text x="175" y="436" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#1b2440">calcularCuota()</text>
+<text x="175.0" y="472.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#1b2440" text-anchor="start">¿aplica bien el descuento</text>
+<text x="175.0" y="494.9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#1b2440" text-anchor="start">por hermanos?</text>
+<text x="300.0" y="575.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">otras funciones: validarDNI(),</text>
+<text x="300.0" y="597.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">enviarCorreo()...</text>
+<rect x="600.0" y="330.0" width="270.0" height="110.0" rx="14" fill="white" stroke="#cfd5df" stroke-width="2"/>
+<text x="735.0" y="392.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Pasarela de pago</text>
+<rect x="600.0" y="560.0" width="270.0" height="110.0" rx="14" fill="white" stroke="#cfd5df" stroke-width="2"/>
+<text x="735.0" y="622.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Base de datos</text>
+<line x1="472.0" y1="420.0" x2="596.0" y2="390.0" stroke="#7c6fe0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<line x1="472.0" y1="560.0" x2="596.0" y2="610.0" stroke="#7c6fe0" stroke-width="3" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<circle cx="535" cy="405" r="15" fill="white" stroke="#7c6fe0" stroke-width="2"/>
+<text x="535.0" y="411.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" fill="#4b3fb5" text-anchor="middle">?</text>
+<circle cx="535" cy="585" r="15" fill="white" stroke="#7c6fe0" stroke-width="2"/>
+<text x="535.0" y="591.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" fill="#4b3fb5" text-anchor="middle">?</text>
+<polygon points="1145.0,160 1215.0,160 1255.0,234 1105.0,234" fill="#2f9e63"/>
+<text x="1180.0" y="204.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="white" text-anchor="middle">Aceptación</text>
+<polygon points="1105.0,242 1255.0,242 1295.0,316 1065.0,316" fill="#2f7de1"/>
+<text x="1180.0" y="286.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="white" text-anchor="middle">Sistema</text>
+<polygon points="1065.0,324 1295.0,324 1335.0,398 1025.0,398" fill="#7c6fe0"/>
+<text x="1180.0" y="368.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="white" text-anchor="middle">Integración</text>
+<polygon points="1025.0,406 1335.0,406 1375.0,480 985.0,480" fill="#1f9aa8"/>
+<text x="1180.0" y="450.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="white" text-anchor="middle">Unitarias</text>
+<text x="1180.0" y="144.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1b2440" text-anchor="middle">¿Cuántos tests de cada nivel?</text>
+<rect x="1010.0" y="514.0" width="340.0" height="190.0" rx="14" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="1030.0" y="548.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="start">Cuanto más abajo:</text>
+<text x="1040.0" y="584.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">•</text>
+<text x="1058.0" y="584.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">más tests</text>
+<text x="1040.0" y="614.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">•</text>
+<text x="1058.0" y="614.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">más rápidos de ejecutar</text>
+<text x="1040.0" y="644.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">•</text>
+<text x="1058.0" y="644.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">más barato arreglar lo que</text>
+<text x="1058.0" y="674.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">encuentran (regla 1-10-100)</text>
+</svg>
