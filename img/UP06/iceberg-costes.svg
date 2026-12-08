@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1200.0" height="900.0" rx="0" fill="#fbfcfe"/>
+<text x="600.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">El iceberg del coste del software</text>
+<text x="600.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Lo que se ve (horas × tarifa) es solo una pequeña parte</text>
+<rect x="0.0" y="330.0" width="1200.0" height="570.0" rx="0" fill="#dcecf8"/>
+<rect x="0.0" y="330.0" width="1200.0" height="6.0" rx="0" fill="#9cc6e8"/>
+<path d="M 600 175 L 680 240 L 720 300 L 760 330 L 440 330 L 500 270 L 545 215 Z" stroke="#9cc6e8" stroke-width="2" fill="white" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="290.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2440" text-anchor="middle">Programar</text>
+<text x="600.0" y="318.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="middle">horas × tarifa</text>
+<rect x="820.0" y="200.0" width="300.0" height="86.0" rx="14" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="970.0" y="236.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="bold" fill="#1b2440" text-anchor="middle">Lo que se ve</text>
+<text x="970.0" y="266.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="normal" fill="#4a5368" text-anchor="middle">≈ 20 % del coste</text>
+<line x1="815.0" y1="243.0" x2="735.0" y2="262.0" stroke="#9aa3b2" stroke-width="3" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<path d="M 440 336 L 760 336 L 940 420 L 1060 560 L 1000 720 L 820 820 L 560 840 L 330 790 L 160 660 L 150 520 L 280 420 Z" stroke="#7fb2dc" stroke-width="2" fill="#b9d8f0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="405.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#174a78" text-anchor="middle">Costes ocultos  ≈ 80 %</text>
+<rect x="314.5" y="460.0" width="238.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="433.5" y="492.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Impuestos y cargas</text>
+<rect x="574.5" y="460.0" width="117.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="633.0" y="492.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Gestión</text>
+<rect x="713.5" y="460.0" width="172.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="799.5" y="492.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Coordinación</text>
+<rect x="347.5" y="542.0" width="139.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="417.0" y="574.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Reuniones</text>
+<rect x="508.5" y="542.0" width="139.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="578.0" y="574.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Formación</text>
+<rect x="669.5" y="542.0" width="183.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="761.0" y="574.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Documentación</text>
+<rect x="325.5" y="624.0" width="117.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="384.0" y="656.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Pruebas</text>
+<rect x="464.5" y="624.0" width="117.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="523.0" y="656.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Errores</text>
+<rect x="603.5" y="624.0" width="271.0" height="50.0" rx="25" fill="white" stroke="#7fb2dc" stroke-width="2"/>
+<text x="739.0" y="656.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#174a78" text-anchor="middle">Parches de emergencia</text>
+<text x="600.0" y="875.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#174a78" text-anchor="middle" font-style="italic">Ojo: habla de costes ocultos, no del reparto entre desarrollo y mantenimiento.</text>
+</svg>

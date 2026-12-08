@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="810" viewBox="0 0 1400 810">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1400.0" height="810.0" rx="0" fill="#fbfcfe"/>
+<text x="700.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">Los tipos de mantenimiento</text>
+<text x="700.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Clasifican el motivo del cambio. Ejemplos con la web de inscripciones del club de baloncesto</text>
+<rect x="50.0" y="125.0" width="630.0" height="255.0" rx="16" fill="white" stroke="#e0504a" stroke-width="2.5"/>
+<rect x="50.0" y="125.0" width="14.0" height="255.0" rx="7" fill="#e0504a"/>
+<text x="88.0" y="175.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#a3261f" text-anchor="start">Correctivo</text>
+<rect x="566.4" y="149.0" width="91.6" height="34.0" rx="17" fill="#fbe0df"/>
+<text x="612.2" y="172.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#a3261f" text-anchor="middle">El bug</text>
+<text x="88.0" y="223.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#1b2440" text-anchor="start">¿Algo que debía funcionar no funciona?</text>
+<rect x="88.0" y="247.0" width="560.0" height="104.0" rx="10" fill="#fbe0df"/>
+<text x="106.0" y="277.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#a3261f" text-anchor="start">Ejemplo</text>
+<text x="106.0" y="305.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">Al pagar la cuota con algunas tarjetas,</text>
+<text x="106.0" y="329.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">la web da error y la inscripción se pierde.</text>
+<rect x="720.0" y="125.0" width="630.0" height="255.0" rx="16" fill="white" stroke="#2f7de1" stroke-width="2.5"/>
+<rect x="720.0" y="125.0" width="14.0" height="255.0" rx="7" fill="#2f7de1"/>
+<text x="758.0" y="175.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#1d4f99" text-anchor="start">Adaptativo</text>
+<rect x="1130.8" y="149.0" width="197.2" height="34.0" rx="17" fill="#dbe8fb"/>
+<text x="1229.4" y="172.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1d4f99" text-anchor="middle">El entorno cambia</text>
+<text x="758.0" y="223.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#1b2440" text-anchor="start">¿El software está bien, pero el mundo cambió?</text>
+<rect x="758.0" y="247.0" width="560.0" height="104.0" rx="10" fill="#dbe8fb"/>
+<text x="776.0" y="277.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d4f99" text-anchor="start">Ejemplo</text>
+<text x="776.0" y="305.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">La pasarela de pago cambia su API</text>
+<text x="776.0" y="329.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">y hay que adaptar la integración.</text>
+<rect x="50.0" y="410.0" width="630.0" height="255.0" rx="16" fill="white" stroke="#2f9e63" stroke-width="2.5"/>
+<rect x="50.0" y="410.0" width="14.0" height="255.0" rx="7" fill="#2f9e63"/>
+<text x="88.0" y="460.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#1d6b42" text-anchor="start">Perfectivo</text>
+<rect x="566.4" y="434.0" width="91.6" height="34.0" rx="17" fill="#d7f1e2"/>
+<text x="612.2" y="457.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1d6b42" text-anchor="middle">Mejora</text>
+<text x="88.0" y="508.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#1b2440" text-anchor="start">¿El usuario quiere algo más o algo mejor?</text>
+<rect x="88.0" y="532.0" width="560.0" height="104.0" rx="10" fill="#d7f1e2"/>
+<text x="106.0" y="562.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#1d6b42" text-anchor="start">Ejemplo</text>
+<text x="106.0" y="590.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">Las familias piden descargar</text>
+<text x="106.0" y="614.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">el recibo de la cuota en PDF.</text>
+<rect x="720.0" y="410.0" width="630.0" height="255.0" rx="16" fill="white" stroke="#f08a2c" stroke-width="2.5"/>
+<rect x="720.0" y="410.0" width="14.0" height="255.0" rx="7" fill="#f08a2c"/>
+<text x="758.0" y="460.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#b35a10" text-anchor="start">Preventivo</text>
+<rect x="1111.6" y="434.0" width="216.4" height="34.0" rx="17" fill="#fde3c8"/>
+<text x="1219.8" y="457.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#b35a10" text-anchor="middle">Salud a largo plazo</text>
+<text x="758.0" y="508.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#1b2440" text-anchor="start">¿Nadie se queja, pero sabemos que hay que actuar?</text>
+<rect x="758.0" y="532.0" width="560.0" height="104.0" rx="10" fill="#fde3c8"/>
+<text x="776.0" y="562.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#b35a10" text-anchor="start">Ejemplo</text>
+<text x="776.0" y="590.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">Actualizar el framework antes de que</text>
+<text x="776.0" y="614.3" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1b2440" text-anchor="start">deje de recibir parches de seguridad.</text>
+<rect x="50.0" y="695.0" width="1300.0" height="92.0" rx="16" fill="#f1f3f7" stroke="#b9c0cc" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="80.0" y="733.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" text-anchor="start"><tspan font-weight="bold" fill="#1b2440">Incidencias de datos </tspan><tspan font-weight="normal" fill="#4a5368">(estrictamente, no es mantenimiento del software)</tspan></text>
+<text x="80.0" y="765.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="normal" fill="#4a5368" text-anchor="start">Un jugador inscrito dos veces bloquea su ficha: se corrige el dato, no el código. Si se repite, pide un perfectivo que valide mejor.</text>
+</svg>

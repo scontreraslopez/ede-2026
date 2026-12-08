@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1400.0" height="740.0" rx="0" fill="#fbfcfe"/>
+<text x="700.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">El cuello de botella se mueve</text>
+<text x="700.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Si aceleras una máquina, el atasco aparece en la siguiente</text>
+<text x="60.0" y="150.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#1b2440" text-anchor="start">Antes</text>
+<text x="60.0" y="176.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">codificar era lo lento</text>
+<text x="375.0" y="197.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Decidir qué construir</text>
+<rect x="250.0" y="230.0" width="250.0" height="110.0" rx="14" fill="#2f7de1"/>
+<text x="735.0" y="197.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Codificar</text>
+<rect x="610.0" y="268.0" width="250.0" height="34.0" rx="14" fill="#e0504a"/>
+<text x="735.0" y="328.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#a3261f" text-anchor="middle">atasco</text>
+<line x1="872.0" y1="285.0" x2="956.0" y2="285.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<text x="1095.0" y="197.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Revisar, probar e integrar</text>
+<rect x="970.0" y="230.0" width="250.0" height="110.0" rx="14" fill="#2f7de1"/>
+<rect x="524.0" y="254.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="524.0" y="276.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="524.0" y="298.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="546.0" y="254.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="546.0" y="276.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="546.0" y="298.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="568.0" y="254.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="568.0" y="276.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="568.0" y="298.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<line x1="1232.0" y1="285.0" x2="1268.0" y2="285.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="1276.0" y="259.0" width="120.0" height="52.0" rx="26" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="1336.0" y="291.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="middle">Producción</text>
+<text x="60.0" y="410.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="#1b2440" text-anchor="start">Ahora</text>
+<text x="60.0" y="436.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">con agentes</text>
+<text x="375.0" y="457.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Decidir qué construir</text>
+<rect x="250.0" y="528.0" width="250.0" height="34.0" rx="14" fill="#e0504a"/>
+<text x="375.0" y="588.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#a3261f" text-anchor="middle">atasco</text>
+<line x1="512.0" y1="545.0" x2="596.0" y2="545.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<text x="735.0" y="457.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Codificar</text>
+<rect x="610.0" y="475.0" width="250.0" height="140.0" rx="14" fill="#2f7de1"/>
+<text x="1095.0" y="457.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1b2440" text-anchor="middle">Revisar, probar e integrar</text>
+<rect x="970.0" y="528.0" width="250.0" height="34.0" rx="14" fill="#e0504a"/>
+<text x="1095.0" y="588.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#a3261f" text-anchor="middle">atasco</text>
+<rect x="165.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="165.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="165.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="187.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="187.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="187.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="873.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="873.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="873.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="895.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="895.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="895.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="917.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="917.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="917.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="939.0" y="514.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="939.0" y="536.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<rect x="939.0" y="558.0" width="18.0" height="18.0" rx="4" fill="#f08a2c"/>
+<line x1="1232.0" y1="545.0" x2="1268.0" y2="545.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="1276.0" y="519.0" width="120.0" height="52.0" rx="26" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="1336.0" y="551.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="middle">Producción</text>
+<text x="60.0" y="650.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="start" font-style="italic">Los cuadrados naranjas son trabajo esperando su turno.</text>
+<rect x="60.0" y="668.0" width="1280.0" height="52.0" rx="12" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="700.0" y="701.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" text-anchor="middle"><tspan font-weight="bold" fill="#1b2440">El código es barato. </tspan><tspan font-weight="normal" fill="#4a5368">Lo caro es especificar antes, y revisar, probar e integrar después.</tspan></text>
+</svg>

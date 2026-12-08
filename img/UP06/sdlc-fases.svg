@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1530" height="520" viewBox="0 0 1530 520">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1530.0" height="520.0" rx="0" fill="#fbfcfe"/>
+<text x="765.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">El ciclo de vida del software (SDLC)</text>
+<text x="765.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Las fases que hay que hacer siempre, sea cual sea la metodología</text>
+<rect x="30.0" y="220.0" width="96.0" height="46.0" rx="23" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="78.0" y="250.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#4a5368" text-anchor="middle">Idea</text>
+<line x1="126.0" y1="243.0" x2="142.0" y2="243.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="150.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#7c6fe0" stroke-width="2"/>
+<path d="M 150 194 V 162 Q 150 150 162 150 H 314 Q 326 150 326 162 V 194 Z" fill="#7c6fe0"/>
+<text x="238.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">1. Análisis</text>
+<rect x="164.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#e4e0fb"/>
+<text x="238.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#4b3fb5" text-anchor="middle">El QUÉ</text>
+<text x="238.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Qué necesita</text>
+<text x="238.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">el cliente: requisitos</text>
+<line x1="331.0" y1="252.5" x2="351.0" y2="252.5" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="358.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<path d="M 358 194 V 162 Q 358 150 370 150 H 522 Q 534 150 534 162 V 194 Z" fill="#2f7de1"/>
+<text x="446.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">2. Diseño</text>
+<rect x="372.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#dbe8fb"/>
+<text x="446.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1d4f99" text-anchor="middle">El CÓMO</text>
+<text x="446.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Arquitectura, datos</text>
+<text x="446.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">e interfaces</text>
+<line x1="539.0" y1="252.5" x2="559.0" y2="252.5" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="566.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#1f9aa8" stroke-width="2"/>
+<path d="M 566 194 V 162 Q 566 150 578 150 H 730 Q 742 150 742 162 V 194 Z" fill="#1f9aa8"/>
+<text x="654.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">3. Codificación</text>
+<rect x="580.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#d3eff2"/>
+<text x="654.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#13646e" text-anchor="middle">La CONSTRUCCIÓN</text>
+<text x="654.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Traducir el diseño</text>
+<text x="654.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">a código</text>
+<line x1="747.0" y1="252.5" x2="767.0" y2="252.5" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="774.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#f08a2c" stroke-width="2"/>
+<path d="M 774 194 V 162 Q 774 150 786 150 H 938 Q 950 150 950 162 V 194 Z" fill="#f08a2c"/>
+<text x="862.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">4. Pruebas</text>
+<rect x="788.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#fde3c8"/>
+<text x="862.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#b35a10" text-anchor="middle">¿Funciona?</text>
+<text x="862.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Encontrar los fallos</text>
+<text x="862.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">antes que el cliente</text>
+<line x1="955.0" y1="252.5" x2="975.0" y2="252.5" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="982.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#2f9e63" stroke-width="2"/>
+<path d="M 982 194 V 162 Q 982 150 994 150 H 1146 Q 1158 150 1158 162 V 194 Z" fill="#2f9e63"/>
+<text x="1070.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">6. Despliegue</text>
+<rect x="996.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#d7f1e2"/>
+<text x="1070.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1d6b42" text-anchor="middle">A producción</text>
+<text x="1070.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Instalar en el</text>
+<text x="1070.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">entorno real de uso</text>
+<line x1="1163.0" y1="252.5" x2="1183.0" y2="252.5" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="1190.0" y="150.0" width="176.0" height="205.0" rx="12" fill="white" stroke="#e0504a" stroke-width="2"/>
+<path d="M 1190 194 V 162 Q 1190 150 1202 150 H 1354 Q 1366 150 1366 162 V 194 Z" fill="#e0504a"/>
+<text x="1278.0" y="178.8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="white" text-anchor="middle">7. Mantenimiento</text>
+<rect x="1204.0" y="208.0" width="148.0" height="40.0" rx="8" fill="#fbe0df"/>
+<text x="1278.0" y="235.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#a3261f" text-anchor="middle">La vida útil</text>
+<text x="1278.0" y="285.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">Uso, corrección</text>
+<text x="1278.0" y="304.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">y evolución</text>
+<line x1="1371.0" y1="243.0" x2="1406.0" y2="243.0" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-g)"/>
+<rect x="1414.0" y="220.0" width="96.0" height="46.0" rx="23" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="1462.0" y="250.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a5368" text-anchor="middle">Retirada</text>
+<path d="M 1278.0 146 C 1278.0 110, 1218.0 110, 1158.0 110 L 358.0 110 C 298.0 110, 238.0 110, 238.0 142" stroke="#e0504a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah-r)" stroke-dasharray="9 7"/>
+<rect x="508.0" y="94.0" width="500.0" height="32.0" rx="16" fill="#fbfcfe"/>
+<text x="758.0" y="116.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#a3261f" text-anchor="middle">Cada cambio importante vuelve a recorrer las fases</text>
+<rect x="150.0" y="379.0" width="1216.0" height="48.0" rx="12" fill="#f1f3f7" stroke="#cfd5df" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="758.0" y="410.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="middle"><tspan font-weight="bold" fill="#1b2440">5. Documentación: </tspan><tspan font-weight="normal" fill="#4a5368">transversal, se hace durante todo el ciclo</tspan></text>
+<rect x="150.0" y="455.0" width="1216.0" height="56.0" rx="12" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="758.0" y="490.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="middle"><tspan font-weight="bold" fill="#1b2440">Fases</tspan><tspan font-weight="normal" fill="#4a5368"> = qué hay que hacer.   </tspan><tspan font-weight="bold" fill="#1b2440">Metodología</tspan><tspan font-weight="normal" fill="#4a5368"> = cómo se ordenan y cuántas vueltas se dan (cascada, iterativo, Scrum...).</tspan></text>
+</svg>

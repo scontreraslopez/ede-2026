@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+<defs>
+<marker id="ah-g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5368"/></marker>
+<marker id="ah-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c6fe0"/></marker>
+<marker id="ah-gr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f9e63"/></marker>
+<marker id="ah-o" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f08a2c"/></marker>
+<marker id="ah-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f7de1"/></marker>
+<marker id="ah-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0504a"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="1400.0" height="760.0" rx="0" fill="#fbfcfe"/>
+<text x="700.0" y="58.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1b2440" text-anchor="middle">El modelo en V</text>
+<text x="700.0" y="92.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="normal" fill="#4a5368" text-anchor="middle">Cada fase de definición tiene su nivel de pruebas, y se planifican a la vez</text>
+<path d="M 220.0 193.0 L 700 625.0 L 1180.0 193.0" stroke="#e7e4fb" stroke-width="60" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="220.0" y1="230.0" x2="305.0" y2="256.0" stroke="#7c6fe0" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<line x1="1095.0" y1="258.0" x2="1180.0" y2="232.0" stroke="#2f9e63" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-gr)"/>
+<line x1="305.0" y1="332.0" x2="390.0" y2="358.0" stroke="#7c6fe0" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<line x1="1010.0" y1="360.0" x2="1095.0" y2="334.0" stroke="#2f9e63" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-gr)"/>
+<line x1="390.0" y1="434.0" x2="475.0" y2="460.0" stroke="#7c6fe0" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<line x1="925.0" y1="462.0" x2="1010.0" y2="436.0" stroke="#2f9e63" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-gr)"/>
+<line x1="475.0" y1="536.0" x2="640.0" y2="584.0" stroke="#7c6fe0" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-p)"/>
+<line x1="760.0" y1="586.0" x2="925.0" y2="538.0" stroke="#2f9e63" stroke-width="4" stroke-linecap="round" marker-end="url(#ah-gr)"/>
+<line x1="394.0" y1="193.0" x2="1006.0" y2="193.0" stroke="#b9c0cc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+<rect x="60.0" y="160.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#7c6fe0" stroke-width="2.5"/>
+<rect x="1020.0" y="160.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#2f9e63" stroke-width="2.5"/>
+<text x="220.0" y="200.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Requisitos del usuario</text>
+<text x="1180.0" y="200.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1d6b42" text-anchor="middle">Pruebas de aceptación</text>
+<line x1="479.0" y1="295.0" x2="921.0" y2="295.0" stroke="#b9c0cc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+<rect x="145.0" y="262.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#7c6fe0" stroke-width="2.5"/>
+<rect x="935.0" y="262.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#2f9e63" stroke-width="2.5"/>
+<text x="305.0" y="302.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Especificación del sistema</text>
+<text x="1095.0" y="302.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1d6b42" text-anchor="middle">Pruebas de sistema</text>
+<line x1="564.0" y1="397.0" x2="836.0" y2="397.0" stroke="#b9c0cc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+<rect x="230.0" y="364.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#7c6fe0" stroke-width="2.5"/>
+<rect x="850.0" y="364.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#2f9e63" stroke-width="2.5"/>
+<text x="390.0" y="394.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Diseño de alto nivel</text>
+<text x="390.0" y="417.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">(arquitectura)</text>
+<text x="1010.0" y="404.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1d6b42" text-anchor="middle">Pruebas de integración</text>
+<line x1="649.0" y1="499.0" x2="751.0" y2="499.0" stroke="#b9c0cc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 7"/>
+<rect x="315.0" y="466.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#7c6fe0" stroke-width="2.5"/>
+<rect x="765.0" y="466.0" width="320.0" height="66.0" rx="12" fill="white" stroke="#2f9e63" stroke-width="2.5"/>
+<text x="475.0" y="496.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Diseño de detalle</text>
+<text x="475.0" y="519.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="middle">(módulos)</text>
+<text x="925.0" y="506.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1d6b42" text-anchor="middle">Pruebas unitarias</text>
+<rect x="585.0" y="176.0" width="230.0" height="34.0" rx="17" fill="#fbfcfe" stroke="#cfd5df" stroke-width="1.5"/>
+<text x="700.0" y="199.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#4a5368" text-anchor="middle">verifica lo definido en</text>
+<rect x="560.0" y="590.0" width="280.0" height="70.0" rx="14" fill="#1f9aa8"/>
+<text x="700.0" y="634.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="bold" fill="white" text-anchor="middle">Codificación</text>
+<text x="60.0" y="135.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#4b3fb5" text-anchor="start">DEFINIR: cada vez con más detalle</text>
+<text x="1340.0" y="135.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#1d6b42" text-anchor="end">VERIFICAR: cada nivel contra su pareja</text>
+<rect x="60.0" y="690.0" width="1280.0" height="50.0" rx="12" fill="white" stroke="#e8ebf0" stroke-width="2"/>
+<text x="700.0" y="722.0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="middle"><tspan font-weight="bold" fill="#1b2440">Sigue siendo predictivo. </tspan><tspan font-weight="normal" fill="#4a5368">Uso típico: sectores regulados (automoción, aeronáutica, sanidad, defensa).</tspan></text>
+</svg>
