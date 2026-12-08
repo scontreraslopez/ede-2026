@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1090" viewBox="0 0 1450 1090">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker></defs>
+<rect x="0" y="0" width="1450" height="1090" rx="0" fill="#fbfcfe"/>
+<text x="725.0" y="62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="#1b2440" text-anchor="middle">Desarrollo iterativo e incremental</text>
+<text x="725.0" y="100" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="normal" fill="#4a5368" text-anchor="middle">Refinar una solución y ampliar el producto</text>
+<rect x="20" y="120" width="695" height="680" rx="16" fill="#f4f2fe" stroke="#d6d1f7" stroke-width="1.5"/>
+<rect x="35" y="133" width="665" height="58" rx="12" fill="#e4e0fb"/>
+<g fill="none" stroke="#7c6fe0" stroke-width="4.8" stroke-linecap="round"><path d="M 258 162 A 17 17 0 0 1 286.9 150.1"/><path d="M 292 162 A 17 17 0 0 1 263.1 173.9"/></g>
+<polygon fill="#7c6fe0" points="293.3,148.7 283.3,143.7 286.2,156.5"/>
+<polygon fill="#7c6fe0" points="256.7,175.3 266.7,180.3 263.8,167.5"/>
+<text x="310" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#1b2440" text-anchor="start">Iterativo</text>
+<text x="45" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" text-anchor="start"><tspan font-weight="normal" fill="#4a5368">Revisamos y </tspan><tspan font-weight="bold" fill="#1b2440">mejoramos una solución</tspan><tspan font-weight="normal" fill="#4a5368"> en sucesivas vueltas.</tspan></text>
+<rect x="35" y="246" width="665" height="38" rx="10" fill="#e4e0fb"/>
+<text x="50" y="271" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" text-anchor="start"><tspan font-weight="bold" fill="#4b3fb5">La funcionalidad es la misma</tspan><tspan font-weight="normal" fill="#4b3fb5">; cambia su calidad o su claridad.</tspan></text>
+<rect x="45" y="305" width="192" height="300" rx="10" fill="white" stroke="#d6d1f7" stroke-width="2"/>
+<path d="M 45 345 V 315 Q 45 305 55 305 H 227 Q 237 305 237 315 V 345 Z" fill="#cfc9f6"/>
+<text x="141.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Versión 1</text>
+<text x="59" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#1b2440" text-anchor="start">Seleccionar fecha</text>
+<text x="59" y="403" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#4a5368" text-anchor="start">Fecha (dd/mm/aaaa):</text>
+<rect x="59" y="411" width="164" height="30" rx="4" fill="white" stroke="#b9c0cc" stroke-width="1.5"/>
+<text x="67" y="431" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#1b2440" text-anchor="start">10/04/2025</text>
+<text x="59" y="465" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#9aa3b2" text-anchor="start" font-style="italic">Hay que escribirla a mano</text>
+<rect x="59" y="555" width="164" height="32" rx="6" fill="#c5cad3"/>
+<text x="141.0" y="575.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="middle">Buscar</text>
+<rect x="272" y="305" width="192" height="300" rx="10" fill="white" stroke="#d6d1f7" stroke-width="2"/>
+<path d="M 272 345 V 315 Q 272 305 282 305 H 454 Q 464 305 464 315 V 345 Z" fill="#cfc9f6"/>
+<text x="368.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#4b3fb5" text-anchor="middle">Versión 2</text>
+<text x="286" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#1b2440" text-anchor="start">Seleccionar fecha</text>
+<text x="288" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="start">‹</text>
+<text x="368.0" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="middle">Abril 2025</text>
+<text x="448" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="end">›</text>
+<text x="292.57142857142856" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">L</text>
+<text x="317.7142857142857" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">M</text>
+<text x="342.85714285714283" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">X</text>
+<text x="368.0" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">J</text>
+<text x="393.1428571428571" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">V</text>
+<text x="418.2857142857143" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">S</text>
+<text x="443.42857142857144" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">D</text>
+<text x="317.7142857142857" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">1</text>
+<text x="342.85714285714283" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">2</text>
+<text x="368.0" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">3</text>
+<text x="393.1428571428571" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">4</text>
+<text x="418.2857142857143" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">5</text>
+<text x="443.42857142857144" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">6</text>
+<text x="292.57142857142856" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">7</text>
+<text x="317.7142857142857" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">8</text>
+<text x="342.85714285714283" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">9</text>
+<rect x="358.0" y="443" width="20" height="18" rx="4" fill="#2f7de1"/>
+<text x="368.0" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">10</text>
+<text x="393.1428571428571" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">11</text>
+<text x="418.2857142857143" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">12</text>
+<text x="443.42857142857144" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">13</text>
+<text x="292.57142857142856" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">14</text>
+<text x="317.7142857142857" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">15</text>
+<text x="342.85714285714283" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">16</text>
+<text x="368.0" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">17</text>
+<text x="393.1428571428571" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">18</text>
+<text x="418.2857142857143" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">19</text>
+<text x="443.42857142857144" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">20</text>
+<text x="292.57142857142856" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">21</text>
+<text x="317.7142857142857" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">22</text>
+<text x="342.85714285714283" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">23</text>
+<text x="368.0" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">24</text>
+<text x="393.1428571428571" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">25</text>
+<text x="418.2857142857143" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">26</text>
+<text x="443.42857142857144" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">27</text>
+<text x="292.57142857142856" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">28</text>
+<text x="317.7142857142857" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">29</text>
+<text x="342.85714285714283" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">30</text>
+<rect x="286" y="555" width="164" height="32" rx="6" fill="#2f7de1"/>
+<text x="368.0" y="575.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Buscar</text>
+<rect x="499" y="305" width="192" height="300" rx="10" fill="white" stroke="#7c6fe0" stroke-width="2"/>
+<path d="M 499 345 V 315 Q 499 305 509 305 H 681 Q 691 305 691 315 V 345 Z" fill="#7c6fe0"/>
+<text x="595.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">Versión 3</text>
+<text x="513" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#1b2440" text-anchor="start">Seleccionar fecha</text>
+<text x="515" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="start">‹</text>
+<text x="595.0" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="middle">Abril 2025</text>
+<text x="675" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#4a5368" text-anchor="end">›</text>
+<text x="519.5714285714286" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">L</text>
+<text x="544.7142857142857" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">M</text>
+<text x="569.8571428571429" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">X</text>
+<text x="595.0" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">J</text>
+<text x="620.1428571428571" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">V</text>
+<text x="645.2857142857142" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">S</text>
+<text x="670.4285714285714" y="419" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#9aa3b2" text-anchor="middle">D</text>
+<text x="544.7142857142857" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">1</text>
+<circle cx="544.7142857142857" cy="441" r="1.8" fill="#2f9e63"/>
+<text x="569.8571428571429" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">2</text>
+<circle cx="569.8571428571429" cy="441" r="1.8" fill="#2f9e63"/>
+<text x="595.0" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">3</text>
+<text x="620.1428571428571" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">4</text>
+<circle cx="620.1428571428571" cy="441" r="1.8" fill="#2f9e63"/>
+<text x="645.2857142857142" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">5</text>
+<text x="670.4285714285714" y="437" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">6</text>
+<text x="519.5714285714286" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">7</text>
+<circle cx="519.5714285714286" cy="460" r="1.8" fill="#2f9e63"/>
+<text x="544.7142857142857" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">8</text>
+<circle cx="544.7142857142857" cy="460" r="1.8" fill="#2f9e63"/>
+<text x="569.8571428571429" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">9</text>
+<rect x="585.0" y="443" width="20" height="18" rx="4" fill="#2f7de1"/>
+<text x="595.0" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">10</text>
+<text x="620.1428571428571" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">11</text>
+<circle cx="620.1428571428571" cy="460" r="1.8" fill="#2f9e63"/>
+<text x="645.2857142857142" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">12</text>
+<text x="670.4285714285714" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">13</text>
+<text x="519.5714285714286" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">14</text>
+<circle cx="519.5714285714286" cy="479" r="1.8" fill="#2f9e63"/>
+<text x="544.7142857142857" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">15</text>
+<text x="569.8571428571429" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">16</text>
+<circle cx="569.8571428571429" cy="479" r="1.8" fill="#2f9e63"/>
+<text x="595.0" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">17</text>
+<circle cx="595.0" cy="479" r="1.8" fill="#2f9e63"/>
+<text x="620.1428571428571" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">18</text>
+<text x="645.2857142857142" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">19</text>
+<text x="670.4285714285714" y="475" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">20</text>
+<text x="519.5714285714286" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">21</text>
+<text x="544.7142857142857" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">22</text>
+<circle cx="544.7142857142857" cy="498" r="1.8" fill="#2f9e63"/>
+<text x="569.8571428571429" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">23</text>
+<circle cx="569.8571428571429" cy="498" r="1.8" fill="#2f9e63"/>
+<text x="595.0" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">24</text>
+<text x="620.1428571428571" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">25</text>
+<circle cx="620.1428571428571" cy="498" r="1.8" fill="#2f9e63"/>
+<text x="645.2857142857142" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">26</text>
+<text x="670.4285714285714" y="494" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#c3c8d2" text-anchor="middle">27</text>
+<text x="519.5714285714286" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">28</text>
+<circle cx="519.5714285714286" cy="517" r="1.8" fill="#2f9e63"/>
+<text x="544.7142857142857" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">29</text>
+<circle cx="544.7142857142857" cy="517" r="1.8" fill="#2f9e63"/>
+<text x="569.8571428571429" y="513" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#1b2440" text-anchor="middle">30</text>
+<circle cx="517" cy="538" r="3" fill="#2f9e63"/>
+<text x="525" y="542" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#4a5368" text-anchor="start">hay huecos libres</text>
+<rect x="513" y="555" width="164" height="32" rx="6" fill="#2f7de1"/>
+<text x="595.0" y="575.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Ver huecos de ese día</text>
+<line x1="243" y1="455" x2="264" y2="455" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<line x1="470" y1="455" x2="491" y2="455" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="45" y="618" width="645" height="36" rx="18" fill="white" stroke="#d6d1f7" stroke-width="1.5"/>
+<g fill="none" stroke="#7c6fe0" stroke-width="2.5" stroke-linecap="round"><path d="M 61 636 A 9 9 0 0 1 76.3 629.7"/><path d="M 79 636 A 9 9 0 0 1 63.7 642.3"/></g>
+<polygon fill="#7c6fe0" points="79.7,628.9 74.4,626.3 75.9,633.1"/>
+<polygon fill="#7c6fe0" points="60.3,643.1 65.6,645.7 64.1,638.9"/>
+<text x="88" y="641" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a5368" text-anchor="start">Cada versión se prueba con usuarios y su feedback guía la siguiente</text>
+<rect x="35" y="670" width="665" height="115" rx="14" fill="white" stroke="#d6d1f7" stroke-width="1.5"/>
+<circle cx="90" cy="727" r="34" fill="#e4e0fb"/>
+<circle cx="90" cy="723" r="13.6" fill="#7c6fe0"/>
+<rect x="83.4" y="736.9" width="13.2" height="7.04" rx="2" fill="#7c6fe0"/>
+<text x="140" y="715" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b2440" text-anchor="start">Iteración: refinamos una solución.</text>
+<text x="140" y="743" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">Ejemplo: rehacemos la pantalla de selección de fecha</text>
+<text x="140" y="765" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">porque los usuarios no la entienden.</text>
+<rect x="735" y="120" width="695" height="680" rx="16" fill="#f1faf5" stroke="#c9ead7" stroke-width="1.5"/>
+<rect x="750" y="133" width="665" height="58" rx="12" fill="#d7f1e2"/>
+<rect x="950.0" y="163.7" width="8.84" height="15.3" rx="3" fill="#2f9e63"/>
+<rect x="962.24" y="154.52" width="8.84" height="24.48" rx="3" fill="#2f9e63"/>
+<rect x="974.48" y="145.0" width="8.84" height="34.0" rx="3" fill="#2f9e63"/>
+<text x="1003" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" fill="#1b2440" text-anchor="start">Incremental</text>
+<text x="760" y="230" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" text-anchor="start"><tspan font-weight="normal" fill="#4a5368">Añadimos </tspan><tspan font-weight="bold" fill="#1b2440">partes funcionales</tspan><tspan font-weight="normal" fill="#4a5368"> al producto en versiones sucesivas.</tspan></text>
+<rect x="750" y="246" width="665" height="38" rx="10" fill="#d7f1e2"/>
+<text x="765" y="271" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#1d6b42" text-anchor="start">Cada incremento amplía lo anterior y debe integrarse sin romperlo.</text>
+<rect x="760" y="305" width="192" height="345" rx="10" fill="white" stroke="#c9ead7" stroke-width="2"/>
+<path d="M 760 345 V 315 Q 760 305 770 305 H 942 Q 952 305 952 315 V 345 Z" fill="#bfe6cf"/>
+<text x="856.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1d6b42" text-anchor="middle">Incremento 1</text>
+<text x="774" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1b2440" text-anchor="start">Mi reserva</text>
+<rect x="774" y="387.16" width="18" height="15.84" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="774" y="387.16" width="18" height="5.040000000000001" rx="3" fill="#2f7de1"/>
+<line x1="779.0" y1="385" x2="779.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="787.0" y1="385" x2="787.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="800" y="400" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<rect x="778" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="793" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="808" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="823" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="838" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="853" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="868" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="778" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="793" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="808" y="428" width="11" height="11" rx="2" fill="#2f7de1"/>
+<rect x="823" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="838" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="853" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="868" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="778" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="793" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="808" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="823" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="838" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="853" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="868" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="774" y="465" width="164" height="30" rx="6" fill="#2f7de1"/>
+<text x="856.0" y="484.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Ver huecos</text>
+<rect x="987" y="305" width="192" height="345" rx="10" fill="white" stroke="#c9ead7" stroke-width="2"/>
+<path d="M 987 345 V 315 Q 987 305 997 305 H 1169 Q 1179 305 1179 315 V 345 Z" fill="#bfe6cf"/>
+<text x="1083.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1d6b42" text-anchor="middle">Incremento 2</text>
+<text x="1001" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1b2440" text-anchor="start">Mi reserva</text>
+<rect x="1001" y="387.16" width="18" height="15.84" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="1001" y="387.16" width="18" height="5.040000000000001" rx="3" fill="#2f7de1"/>
+<line x1="1006.0" y1="385" x2="1006.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1014.0" y1="385" x2="1014.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1027" y="400" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<rect x="1005" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1020" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1035" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1050" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1065" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1080" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1095" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1005" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1020" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1035" y="428" width="11" height="11" rx="2" fill="#2f7de1"/>
+<rect x="1050" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1065" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1080" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1095" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1005" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1020" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1035" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1050" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1065" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1080" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1095" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<line x1="999" y1="461" x2="1167" y2="461" stroke="#e8ebf0" stroke-width="2"/>
+<circle cx="1011" cy="481" r="10" fill="#2f9e63"/>
+<path d="M 1006.0 481 H 1016.0 M 1011 476.0 V 486.0" stroke="white" stroke-width="3.0" stroke-linecap="round"/>
+<text x="1029" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Reservar</text>
+<text x="1165" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#2f9e63" text-anchor="end">nuevo</text>
+<rect x="1001" y="499" width="164" height="30" rx="6" fill="#2f9e63"/>
+<text x="1083.0" y="518.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Reservar</text>
+<rect x="1214" y="305" width="192" height="345" rx="10" fill="white" stroke="#2f9e63" stroke-width="2"/>
+<path d="M 1214 345 V 315 Q 1214 305 1224 305 H 1396 Q 1406 305 1406 315 V 345 Z" fill="#2f9e63"/>
+<text x="1310.0" y="332" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">Incremento 3</text>
+<text x="1228" y="371" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1b2440" text-anchor="start">Mi reserva</text>
+<rect x="1228" y="387.16" width="18" height="15.84" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="1228" y="387.16" width="18" height="5.040000000000001" rx="3" fill="#2f7de1"/>
+<line x1="1233.0" y1="385" x2="1233.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1241.0" y1="385" x2="1241.0" y2="389.5" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1254" y="400" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<rect x="1232" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1247" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1262" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1277" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1292" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1307" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1322" y="413" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1232" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1247" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1262" y="428" width="11" height="11" rx="2" fill="#2f7de1"/>
+<rect x="1277" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1292" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1307" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1322" y="428" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1232" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1247" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1262" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1277" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1292" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1307" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<rect x="1322" y="443" width="11" height="11" rx="2" fill="#e8ebf0"/>
+<line x1="1226" y1="461" x2="1394" y2="461" stroke="#e8ebf0" stroke-width="2"/>
+<circle cx="1238" cy="481" r="10" fill="#2f9e63"/>
+<path d="M 1233.0 481 H 1243.0 M 1238 476.0 V 486.0" stroke="white" stroke-width="3.0" stroke-linecap="round"/>
+<text x="1256" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Reservar</text>
+<text x="1392" y="486" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#2f9e63" text-anchor="end"></text>
+<rect x="1228" y="499" width="164" height="30" rx="6" fill="#2f9e63"/>
+<text x="1310.0" y="518.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="white" text-anchor="middle">Reservar</text>
+<line x1="1226" y1="539" x2="1394" y2="539" stroke="#e8ebf0" stroke-width="2"/>
+<circle cx="1238" cy="559" r="10" fill="#f08a2c"/>
+<path d="M 1233.0 559 H 1243.0 M 1238 554.0 V 564.0" stroke="white" stroke-width="3.0" stroke-linecap="round"/>
+<text x="1256" y="564" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1b2440" text-anchor="start">Cancelar</text>
+<text x="1392" y="564" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="#b35a10" text-anchor="end">nuevo</text>
+<rect x="1228" y="577" width="164" height="30" rx="6" fill="#fde2e2"/>
+<text x="1310.0" y="596.68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0392b" text-anchor="middle">Cancelar reserva</text>
+<line x1="958" y1="455" x2="979" y2="455" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<line x1="1185" y1="455" x2="1206" y2="455" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="750" y="670" width="665" height="115" rx="14" fill="white" stroke="#c9ead7" stroke-width="1.5"/>
+<circle cx="805" cy="727" r="34" fill="#d7f1e2"/>
+<rect x="791.36" y="713.36" width="27.28" height="27.28" rx="4" fill="#2f9e63"/>
+<circle cx="818.64" cy="727" r="5.2" fill="#2f9e63"/>
+<circle cx="805" cy="713.36" r="5.2" fill="#2f9e63"/>
+<text x="855" y="715" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" text-anchor="start"><tspan font-weight="bold" fill="#1b2440">Incremento: </tspan><tspan font-weight="normal" fill="#1b2440">añadimos capacidad funcional.</tspan></text>
+<text x="855" y="743" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">Ejemplo: primero consultar huecos, después reservar</text>
+<text x="855" y="765" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="normal" fill="#4a5368" text-anchor="start">y, por último, cancelar.</text>
+<rect x="20" y="815" width="1410" height="260" rx="16" fill="#fff6ec" stroke="#f6d3ad" stroke-width="1.5"/>
+<circle cx="70" cy="868" r="34" fill="#fde3c8"/>
+<circle cx="70" cy="868" r="24.0" fill="#f08a2c"/>
+<circle cx="70" cy="868" r="19.2" fill="white"/>
+<circle cx="70" cy="868" r="14.4" fill="#f08a2c"/>
+<circle cx="70" cy="868" r="9.6" fill="white"/>
+<circle cx="70" cy="868" r="4.8" fill="#f08a2c"/>
+<text x="115" y="880" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#1b2440" text-anchor="start">¿Y si hacemos ambas cosas?</text>
+<text x="40" y="925" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#4a5368" text-anchor="start">Podemos mejorar lo que ya existe (iterar) y, al mismo</text>
+<text x="40" y="950" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="normal" fill="#4a5368" text-anchor="start">tiempo, añadir nuevas capacidades (incrementar).</text>
+<rect x="35" y="965" width="690" height="36" rx="10" fill="#fde3c8"/>
+<text x="50" y="989" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" text-anchor="start"><tspan font-weight="bold" fill="#b35a10">Ejemplo: </tspan><tspan font-weight="normal" fill="#b35a10">en la versión 3 mejoramos la reserva y añadimos cancelaciones.</tspan></text>
+<rect x="755" y="830" width="205" height="170" rx="10" fill="white" stroke="#f6d3ad" stroke-width="2"/>
+<path d="M 755 864 V 840 Q 755 830 765 830 H 950 Q 960 830 960 840 V 864 Z" fill="#fbd3a8"/>
+<text x="857.5" y="853" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#b35a10" text-anchor="middle">Versión 1</text>
+<rect x="980" y="830" width="205" height="170" rx="10" fill="white" stroke="#f6d3ad" stroke-width="2"/>
+<path d="M 980 864 V 840 Q 980 830 990 830 H 1175 Q 1185 830 1185 840 V 864 Z" fill="#fbd3a8"/>
+<text x="1082.5" y="853" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#b35a10" text-anchor="middle">Versión 2</text>
+<rect x="1205" y="830" width="205" height="170" rx="10" fill="white" stroke="#f08a2c" stroke-width="2"/>
+<path d="M 1205 864 V 840 Q 1205 830 1215 830 H 1400 Q 1410 830 1410 840 V 864 Z" fill="#f08a2c"/>
+<text x="1307.5" y="853" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Versión 3</text>
+<line x1="964" y1="920" x2="974" y2="920" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<line x1="1189" y1="920" x2="1199" y2="920" stroke="#9aa3b2" stroke-width="4" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="767" y="883.92" width="16" height="14.08" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="767" y="883.92" width="16" height="4.48" rx="3" fill="#2f7de1"/>
+<line x1="771.5" y1="882" x2="771.5" y2="886.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="778.5" y1="882" x2="778.5" y2="886.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="791" y="896" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<text x="791" y="911" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#4a5368" text-anchor="start">(lista de horas)</text>
+<rect x="992" y="879.92" width="16" height="14.08" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="992" y="879.92" width="16" height="4.48" rx="3" fill="#2f7de1"/>
+<line x1="996.5" y1="878" x2="996.5" y2="882.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1003.5" y1="878" x2="1003.5" y2="882.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1016" y="892" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<text x="1016" y="907" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#4a5368" text-anchor="start">(calendario)</text>
+<rect x="1113" y="895" width="64" height="19" rx="9" fill="#7c6fe0"/>
+<text x="1145.0" y="909" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">mejorado</text>
+<circle cx="1000" cy="937" r="8" fill="#2f9e63"/>
+<path d="M 996.0 937 H 1004.0 M 1000 933.0 V 941.0" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1016" y="942" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Reservar</text>
+<rect x="1113" y="928" width="64" height="19" rx="9" fill="#2f9e63"/>
+<text x="1145.0" y="942" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">nuevo</text>
+<rect x="1217" y="879.92" width="16" height="14.08" rx="3" fill="white" stroke="#2f7de1" stroke-width="2"/>
+<rect x="1217" y="879.92" width="16" height="4.48" rx="3" fill="#2f7de1"/>
+<line x1="1221.5" y1="878" x2="1221.5" y2="882.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="1228.5" y1="878" x2="1228.5" y2="882.0" stroke="#2f7de1" stroke-width="2.5" stroke-linecap="round"/>
+<text x="1241" y="892" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Consultar huecos</text>
+<text x="1241" y="907" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#4a5368" text-anchor="start">(calendario)</text>
+<circle cx="1225" cy="928" r="8" fill="#2f9e63"/>
+<path d="M 1221.0 928 H 1229.0 M 1225 924.0 V 932.0" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1241" y="933" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Reservar</text>
+<text x="1241" y="948" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#4a5368" text-anchor="start">(en un solo paso)</text>
+<rect x="1338" y="919" width="64" height="19" rx="9" fill="#7c6fe0"/>
+<text x="1370.0" y="933" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">mejorado</text>
+<circle cx="1225" cy="973" r="8" fill="#f08a2c"/>
+<path d="M 1221.0 973 H 1229.0 M 1225 969.0 V 977.0" stroke="white" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1241" y="978" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1b2440" text-anchor="start">Cancelar</text>
+<rect x="1338" y="964" width="64" height="19" rx="9" fill="#2f9e63"/>
+<text x="1370.0" y="978" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="bold" fill="white" text-anchor="middle">nuevo</text>
+<rect x="35" y="1015" width="300" height="46" rx="12" fill="white" stroke="#d6d1f7" stroke-width="1.5"/>
+<g fill="none" stroke="#7c6fe0" stroke-width="3.1" stroke-linecap="round"><path d="M 51 1038 A 11 11 0 0 1 69.7 1030.3"/><path d="M 73 1038 A 11 11 0 0 1 54.3 1045.7"/></g>
+<polygon fill="#7c6fe0" points="73.9,1029.4 67.4,1026.1 69.2,1034.5"/>
+<polygon fill="#7c6fe0" points="50.1,1046.6 56.6,1049.9 54.8,1041.5"/>
+<text x="85" y="1044" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="start"><tspan font-weight="bold" fill="#1b2440">Iteración</tspan><tspan font-weight="normal" fill="#4a5368"> = refinamiento</tspan></text>
+<rect x="350" y="1015" width="375" height="46" rx="12" fill="white" stroke="#c9ead7" stroke-width="1.5"/>
+<rect x="366.0" y="1039.2" width="6.24" height="10.8" rx="3" fill="#2f9e63"/>
+<rect x="374.64" y="1032.72" width="6.24" height="17.28" rx="3" fill="#2f9e63"/>
+<rect x="383.28" y="1026.0" width="6.24" height="24.0" rx="3" fill="#2f9e63"/>
+<text x="405" y="1044" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="start"><tspan font-weight="bold" fill="#1b2440">Incremento</tspan><tspan font-weight="normal" fill="#4a5368"> = nueva funcionalidad</tspan></text>
+<rect x="745" y="1012" width="665" height="52" rx="12" fill="white" stroke="#e2e5ea" stroke-width="1.5"/>
+<text x="762" y="1034" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#4a5368" text-anchor="start">La elección depende del contexto: desarrollar por incrementos no equivale</text>
+<text x="762" y="1054" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#4a5368" text-anchor="start">automáticamente a ser ágil, y un plazo fijo no obliga por sí solo a usar cascada.</text>
+</svg>
